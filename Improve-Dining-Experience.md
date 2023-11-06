@@ -1,0 +1,3 @@
+* Business Objective: Enhance the dining experience for customers by providing a convenient platform for discovering and exploring restaurant details.
+* Technical Objective: Develop a user-friendly mobile app that lists comprehensive information about restaurants, including menus, reviews, locations, and special offers.
+* Expected Results: Increased user engagement, improved restaurant visibility, and h
