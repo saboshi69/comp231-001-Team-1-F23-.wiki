@@ -1,0 +1,3 @@
+* Business Objective: Assist users in choosing restaurants by offering features like user reviews, ratings, and a variety of search and filter options.
+* Technical Objective: Implement functionalities for restaurant search, filtering, and user-generated content such as reviews and ratings.
+* Expected Results: Greater user confidence in restaurant choices, increased app usage, and improved decision-making for diners. Accomplishment includes a user-friendly restaurant selection tool.
