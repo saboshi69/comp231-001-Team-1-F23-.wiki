@@ -1,1 +1,3 @@
-Welcome to the comp231-001-Team-1-F23- wiki!
+### Welcome to the comp231-001-Team-1-F23- wiki!
+
+The primary objective of our app project is to revolutionize the dining experience for customers. In business terms, we aim to improve user satisfaction and restaurant visibility by providing a convenient platform for discovering and exploring restaurant details. On the technical side, our goal is to create a user-friendly mobile application that offers comprehensive information about restaurants, including menus, reviews, locations, and special offers. This endeavor is expected to yield higher user engagement, improved restaurant selection, a simplified research process, and increased support for restaurants through a secure and privacy-conscious platform. Ultimately, our project seeks to create a valuable and trustworthy tool for both diners and restaurant owners alike.
