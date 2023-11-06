@@ -1,0 +1,3 @@
+* Business Objective: Provide a platform where restaurants can showcase their offerings, attracting a wider customer base and increasing revenue.
+* Technical Objective: Develop tools for restaurants to create profiles, update menus, and engage with potential customers.
+* Expected Results: Increased visibility and customer engagement for restaurants, revenue generation through partnerships, and a mutually beneficial ecosystem. Accomplishment includes a platform for restaurants to reach diners effectively.
